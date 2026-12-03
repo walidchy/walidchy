@@ -1,30 +1,30 @@
-# 👋 Hi there! I'm Walid Chyboub
+<h1 align="center">Walid Chyboub</h1>
 
-Full-Stack Developer | AI & ML Enthusiast | Web & API Innovator  
+<p align="center"><strong>Full-stack developer · Web apps, APIs, and applied machine learning</strong></p>
 
+<p align="center">
+  <a href="https://walid-chyboub.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge"></a>
+  <a href="mailto:chyboubwalid@gmail.com"><img alt="Email Walid" src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+</p>
 
+I enjoy building apps around workflows with a lot of moving parts, from managing a fleet across branches to keeping a week of tasks, expenses, and study sessions in view.
 
-## 💻 About Me
-I'm Walid, a passionate full-stack developer dedicated to creating **efficient, scalable, and intelligent web applications**. I love transforming ideas into seamless digital experiences using **modern web technologies**, AI tools, and machine learning pipelines.  
+## Featured projects
 
-I specialize in both **frontend** and **backend** development, building **dynamic user interfaces**, **robust APIs**, and **intelligent automation** solutions.
+| [AutoSphere](https://github.com/walidchy/AutoSphere) | [LifeOS](https://github.com/walidchy/lifeos) |
+| :--- | :--- |
+| [![AutoSphere operations dashboard with fleet and reservation metrics](https://raw.githubusercontent.com/walidchy/AutoSphere/main/docs/screenshots/operations-dashboard.png)](https://github.com/walidchy/AutoSphere#screenshots) | [![LifeOS dashboard with daily priorities and habit check-ins](https://raw.githubusercontent.com/walidchy/lifeos/main/docs/screenshots/dashboard-desktop-light.jpg)](https://github.com/walidchy/lifeos/blob/main/docs/screenshots/index.md) |
+| A vehicle marketplace and staff workspace for rentals, sales, and fleet operations across branches. | A self-hosted personal workspace for planning, budgeting, study, and private notes. |
 
-I thrive on solving real-world problems and constantly learning new technologies to enhance my craft.  
+**[Emotion AI](https://github.com/walidchy/Emotion_AI)** · A Streamlit app for comparing how different machine learning models classify emotions in text.
 
+## What I work with
 
-## 🔧 Tech Stack
-**Frontend:** HTML5, CSS3, JavaScript, TypeScript, React, React Native, React Query, React Router, Redux, TailwindCSS, Bootstrap, Vite, Figma  
-**Backend:** Node.js, Express.js, Flask, FastAPI, Laravel, Java, Spring Boot, REST APIs  
-**Databases:** MySQL, MongoDB, PostgreSQL, SQLite, Sequelize  
-**AI & ML:** Groq (LLaMA 3), Subnp Free Image API, Python ML Pipelines, Pandas, Joblib  
-**Tools & Platforms:** Docker, Git, GitHub, GitLab, CI/CD, Postman, Jira, Cloudflare Workers  
+| Area | Tools |
+| :--- | :--- |
+| Web & mobile | React, TypeScript, React Native, Tailwind CSS |
+| APIs & data | Laravel, Node.js, FastAPI, Spring Boot, PostgreSQL, MySQL, MongoDB |
+| AI & machine learning | Python, Pandas, Streamlit, Groq |
+| Development & delivery | Docker, Git, CI/CD, Postman, Cloudflare Workers |
 
-
-
-## 🤝 Let’s Connect
-- Email: chyboubwalid@gmail.com  
-
-## ⚡ Fun Fact
-I love combining **AI, web development, and machine learning** to create smart, interactive tools that make learning, business, and everyday workflows easier.  
-
-
+[More projects →](https://github.com/walidchy?tab=repositories)
