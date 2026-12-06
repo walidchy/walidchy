@@ -6,7 +6,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://walid-chyboub.vercel.app/"><strong>Portfolio</strong></a>
+  <a href="https://walidchyboub.com/"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/walid-chyboub-0b2108297/"><strong>LinkedIn</strong></a>
   &nbsp;·&nbsp;
