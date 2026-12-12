@@ -13,10 +13,6 @@
   <a href="mailto:chyboubwalid@gmail.com"><strong>Email</strong></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=walidchy&amp;label=Profile%20views&amp;color=6e40c9&amp;style=flat-square" alt="Profile views counter">
-</p>
-
 ## About me
 
 I’m **Walid Chyboub**, a full-stack developer with 3+ years of experience. I turn Figma designs into accessible web interfaces and build the APIs and databases that support them. My projects span online services, study tools, and defensive security dashboards.
