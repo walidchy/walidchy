@@ -10,48 +10,39 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/walid-chyboub-0b2108297/"><strong>LinkedIn</strong></a>
   &nbsp;·&nbsp;
-  <a href="mailto:chyboubwalid@gmail.com"><strong>Email me</strong></a>
+  <a href="mailto:chyboubwalid@gmail.com"><strong>Email</strong></a>
 </p>
-
-I’m a **full-stack developer** with 3+ years of experience building web apps. I take features from Figma to responsive, accessible interfaces, then build the REST APIs and databases behind them. I also build AI-assisted learning tools and explore how to make security part of everyday development.
-
-## Featured projects
 
 <p align="center">
-  <a href="https://github.com/walidchy/AutoSphere"><img width="47%" src="https://raw.githubusercontent.com/walidchy/Walid-Chyboub/09174618c1b5dc9e90c882d16107311bd18c1ba3/images/autosphere.jpg" alt="AutoSphere rental and sales homepage"></a>
-  &nbsp;
-  <a href="https://github.com/walidchy/Sentinel-AI"><img width="47%" src="https://raw.githubusercontent.com/walidchy/Walid-Chyboub/09174618c1b5dc9e90c882d16107311bd18c1ba3/images/sentinel-ai.png" alt="Sentinel AI dashboard showing synthetic demo telemetry"></a>
+  <img src="https://komarev.com/ghpvc/?username=walidchy&amp;label=Profile%20views&amp;color=6e40c9&amp;style=flat-square" alt="Profile views counter">
 </p>
 
-- [**AutoSphere**](https://github.com/walidchy/AutoSphere) brings vehicle rentals, sales, and fleet operations into one app. Customers can review quotes and track reservations, while staff manage vehicles across branches. **React · Laravel · PostgreSQL**
-- [**Sentinel AI**](https://github.com/walidchy/Sentinel-AI) is a defensive security console for application telemetry, alert investigation, and evaluating anomaly detection models. **React · FastAPI · PostgreSQL · scikit-learn**
-- [**LifeOS**](https://github.com/walidchy/lifeos) is a self-hosted workspace for tasks, budgets, study sessions, habits, and private notes.
-- [**NotebookCW**](https://github.com/walidchy/NotebookCW) uses Groq to answer questions about PDFs and turn them into summaries, quizzes, and briefings.
-- [**MovieSports**](https://github.com/walidchy/MovieSports) brings live sports scores and movie search into a responsive React app.
+## About me
 
-## How I build
+I’m **Walid Chyboub**, a full-stack developer with 3+ years of experience. I turn Figma designs into accessible web interfaces and build the APIs and databases that support them. My projects span online services, study tools, and defensive security dashboards.
 
-<details>
-<summary><strong>Frontend</strong> · React, Next.js, TypeScript</summary>
+## Featured work
 
-I translate Figma designs into responsive components with accessible forms, keyboard navigation, and clear loading and error states. I use Tailwind CSS where it fits the project.
+<p align="center">
+  <a href="https://github.com/walidchy/AutoSphere"><img width="47%" src="https://raw.githubusercontent.com/walidchy/Walid-Chyboub/09174618c1b5dc9e90c882d16107311bd18c1ba3/images/autosphere.jpg" alt="AutoSphere vehicle rental and sales homepage"></a>
+  &nbsp;
+  <a href="https://github.com/walidchy/Sentinel-AI"><img width="47%" src="https://raw.githubusercontent.com/walidchy/Walid-Chyboub/09174618c1b5dc9e90c882d16107311bd18c1ba3/images/sentinel-ai.png" alt="Sentinel AI dashboard with sample security telemetry"></a>
+</p>
 
-</details>
+| Project | What it does |
+| --- | --- |
+| [**AutoSphere**](https://github.com/walidchy/AutoSphere) | Vehicle rentals, sales, and fleet operations across branches. Built with React, Laravel, and PostgreSQL. |
+| [**Sentinel AI**](https://github.com/walidchy/Sentinel-AI) | Application telemetry, alert investigation, and anomaly detection. Built with React, FastAPI, and scikit-learn. |
+| [**LifeOS**](https://github.com/walidchy/lifeos) | A self-hosted workspace for tasks, budgets, study sessions, habits, and private notes. |
+| [**NotebookCW**](https://github.com/walidchy/NotebookCW) | Chat with uploaded PDFs and turn them into briefings and quizzes. Built with React, Express, and Groq. |
+| [**MovieSports**](https://github.com/walidchy/MovieSports) | Browse movies and follow football, basketball, and Formula 1 from one React app. |
+| [**Digital Library**](https://github.com/walidchy/books-libary) | Search Open Library and organize favorites into reading lists, with English and Arabic interfaces. |
+| [**Security Lab**](https://github.com/walidchy/security-lab) | A local web security education project with Flask, React, and Angular interfaces. |
 
-<details>
-<summary><strong>Backend and data</strong> · Node.js, Laravel, Spring Boot</summary>
+## Tools I work with
 
-I build APIs with Express, Laravel, and Spring Boot, and work with PostgreSQL, MySQL, and MongoDB. My projects use server-side validation and role-scoped access where the workflow calls for it.
+- **Frontend** · React, Next.js, TypeScript, Tailwind CSS, Figma
+- **Backend and data** · Node.js, Laravel, Spring Boot, PostgreSQL, MySQL, MongoDB
+- **Delivery and applied AI** · Git, Docker, Jenkins, Python, Groq, scikit-learn
 
-</details>
-
-<details>
-<summary><strong>Delivery and AI</strong> · Docker, Jenkins, Git, Python</summary>
-
-I use Docker, Jenkins, and Git for repeatable development and delivery, and Python, Groq, and scikit-learn for applied AI projects.
-
-</details>
-
-> “Good software makes someone’s day a little easier.”
-
-**Open to freelance projects and full-stack opportunities.**
+I’m open to freelance projects and full-stack roles. [See my portfolio](https://walidchyboub.com/) or [get in touch](mailto:chyboubwalid@gmail.com).
