@@ -62,9 +62,7 @@ More on the [portfolio](https://walidchyboub.com/#archive): Food Relay, Security
 
 ## Tools I work with
 
-| | |
-| :-- | :-- |
-| **Frontend and mobile** | TypeScript, React, Next.js, Angular, Vue, Flutter, Tailwind CSS, Three.js |
-| **Backend** | Laravel, Spring Boot, FastAPI, Node.js, Express, Flask |
-| **Data and AI** | PostgreSQL, MySQL, MongoDB, SQLAlchemy, scikit-learn, Ollama |
-| **Delivery** | Docker, GitHub Actions, Playwright, Jenkins, SonarQube, Figma |
+- **Frontend and mobile** · TypeScript, React, Next.js, Angular, Vue, Flutter, Tailwind CSS, Three.js
+- **Backend** · Laravel, Spring Boot, FastAPI, Node.js, Express, Flask
+- **Data and AI** · PostgreSQL, MySQL, MongoDB, SQLAlchemy, scikit-learn, Ollama
+- **Delivery** · Docker, GitHub Actions, Playwright, Jenkins, SonarQube, Figma
