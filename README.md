@@ -21,9 +21,23 @@ I build web apps and AI tools, including assistants that run on your own compute
 
 ## NEXUS, my own Jarvis
 
-<a href="https://walidchyboub.com/projects/nexus/"><img src="./assets/projects/nexus.webp" width="100%" alt="NEXUS has made a folder and moved two photos into it. Each of the four steps is listed beside its glowing core."></a>
+<p align="center">
+  <a href="https://walidchyboub.com/projects/nexus/"><img src="./assets/projects/nexus.webp" width="74%" alt="NEXUS checks Downloads, creates a Photos folder and verifies that both photos moved. Three lights on the blue core trace the steps."></a>
+  <a href="./assets/projects/nexus-voice.webp"><img src="./assets/projects/nexus-voice.webp" width="23%" alt="Phone Link answers a question in Darija about tomorrow’s schedule. The sample calendar shows an algorithms exam at 9."></a>
+</p>
 
-Give it a whole task in one sentence, in English, French or Darija. NEXUS works through it on your Windows computer and checks each step afterwards. Anything that can’t be undone needs your yes first.
+Say “Fi9 Jarvis” or clap twice, then ask in English, French or Darija. NEXUS shows its plan, runs it on your Windows PC and checks the result. With [Phone Link](https://github.com/walidchy/NEXUS/blob/main/docs/PHONE_LINK.md), you can follow the steps and approve reversible changes from your phone over home Wi-Fi.
+
+**[0.9 preview on `main`](https://github.com/walidchy/NEXUS/blob/main/PROGRESS.md#what-09-brings-together)** · Ask your phone *“Chno 3ndi ghedda?”* (“What’s on my calendar tomorrow?”). You can also move files between devices or get a briefing with your schedule, unread mail and local weather.
+
+<details>
+  <summary>See approvals, briefings and file transfers on a phone (sample data)</summary>
+  <p align="center">
+    <a href="./assets/projects/nexus-phone.webp"><img src="./assets/projects/nexus-phone.webp" width="32%" alt="Phone Link shows memory use and asks before starting a project’s backend."></a>
+    <a href="./assets/projects/nexus-briefing.webp"><img src="./assets/projects/nexus-briefing.webp" width="32%" alt="An evening briefing shows tomorrow’s weather, an exam and a new email about an interview."></a>
+    <a href="./assets/projects/nexus-files.webp"><img src="./assets/projects/nexus-files.webp" width="32%" alt="A report arrives on the PC and a CV is ready to save on the phone."></a>
+  </p>
+</details>
 
 ```text
 3afak wejjed Sentinel AI
@@ -31,7 +45,7 @@ why is my computer slow?
 range mes téléchargements
 ```
 
-On a two-core Linux server with no graphics card, a local 4B model passed all [47 of its test tasks](https://github.com/walidchy/NEXUS/tree/main/backend/evals). I also used those tasks to find its faults, so they don’t predict how it does on new ones.
+Across [five runs](https://github.com/walidchy/NEXUS/blob/main/PROGRESS.md#after-the-first-day-with-06-on-the-laptop-070) on two CPU cores without a GPU, Gemma 4 E2B completed **53–55 of 55 tasks**. I used those same tasks to find bugs. The [suite now has 61 tasks](https://github.com/walidchy/NEXUS/tree/main/backend/evals), including email and calendar tasks.
 
 `Python` `FastAPI` `Tauri` `Rust` `React` `Three.js` `llama.cpp`
 
